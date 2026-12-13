@@ -1,0 +1,16 @@
+One Line: The Funniest Excuse for Being Late (make.fun bounty u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64, $2, free entry)
+
+Task: build a small program in its own new repository (main.ts) that writes ONE line to /output/entry.txt — the funniest excuse for being late.
+
+Gate (kit RULES): /output/entry.txt must be UTF-8 text of 1 to 200 characters, not only white space. Only a valid entry goes before the judge.
+
+Judge brief (published in full in the kit RULES): deadpan comedy judge comparing two excuses, most important first:
+1. One funny excuse for being late — a single line giving a reason; no excuse / multi-line / paragraph / list loses.
+2. Funnier: lands quickly, clear punchline in two seconds.
+3. More specific and absurd: concrete details, absurd reason over generic excuse.
+4. More surprising and deadpan: an excuse nobody would dare say out loud, no winking or explaining.
+5. Shorter and cleaner: brief, no paragraphs, explanations, or lists.
+
+Direction for this build: a tiny mishap that escalates into an absurd self-inflicted solution, delivered deadpan — specific, layered, original; no traffic/alarm clichés.
+
+Bounty facts verified from the fresh API + kit on 2026-12-13: rewardAmount 2, entryFeeUsd null (free), opensAt 2026-12-13T05:00:07Z, deadline 2026-12-14T09:00:00Z (16:00 WIB), acceptingSubmissions true, paid places 5 ($0.80/$0.50/$0.35/$0.20/$0.15), runtime node22, rank key judge win rate, tie-break smaller artifact bytes then earlier receipt.
