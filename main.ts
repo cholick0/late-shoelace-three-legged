@@ -19,8 +19,12 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Revision after the first test run: "on the way out" and "all the way"
+// were filler that delayed the punch. Cutting both keeps the escalation
+// intact, ends the line on "here" — the speaker arriving still tied to
+// themselves — and shrinks the artifact for the size tie-break.
 const ENTRY =
-  "Sorry I'm late — my shoelace snapped on the way out, so I tied it to the other shoe and three-legged-raced myself all the way here.";
+  "Sorry I'm late — my shoelace snapped, so I tied it to the other shoe and three-legged-raced myself here.";
 
 function checkGate(text: string): void {
   const count = [...text].length;
